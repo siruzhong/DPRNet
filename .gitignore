@@ -1,0 +1,25 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv*/
+venv/
+
+# OS & editor files
+.DS_Store
+.ipynb_checkpoints/
+
+# Data, checkpoints, logs, and generated outputs
+datasets/
+checkpoints/
+checkpoints_*/
+logs/
+artifacts/
+docs/*.md
+*.npz

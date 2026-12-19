@@ -1,0 +1,15 @@
+# Install PyTorch separately for your CUDA / CPU environment:
+#   https://pytorch.org/get-started/locally/
+easy-torch==1.3.3
+easydict
+packaging
+setproctitle
+numpy>=1.24,<2.0
+pandas
+scipy
+einops
+sympy
+tqdm>=4.66
+tensorboard>=2.15
+matplotlib
+seaborn

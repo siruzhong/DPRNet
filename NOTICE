@@ -1,0 +1,9 @@
+Dynamic Pattern Recalibration (DPR) & DPRNet
+Copyright 2026-2027 Siru Zhong, Zhao Meng, Haohuan Fu, Haoyang Li, Qingsong Wen, Yuxuan Liang
+
+This product includes software developed as part of BasicTS
+(https://github.com/GestaltCogTeam/BasicTS), licensed under the
+Apache License, Version 2.0.
+
+Portions of src/basicts/models/ adapt baseline implementations whose original
+repositories and licenses are cited in the corresponding source-file headers.
